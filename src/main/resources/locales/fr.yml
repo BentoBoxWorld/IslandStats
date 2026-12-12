@@ -1,22 +1,22 @@
 islandstats:
-  # Names of the statistics, shown as buttons, titles and in chat.
+  # Noms des statistiques, affichés sur les boutons, dans les titres et dans le chat.
   stats:
     kill-entity:
-      name: "Monstres tués par les joueurs"
-      description: "Les monstres qu'un joueur a tué sur l'île"
+      name: "Mobs tués par des joueurs"
+      description: "Les mobs qu'un joueur a tués sur l'île"
     entity-death:
-      name: "Tous les décès de monstres"
-      description: "Chaque monstre qui est mort sur l'île, y compris dans les fermes de monstres"
+      name: "Toutes les morts de mobs"
+      description: "Tous les mobs morts sur l'île, y compris dans les fermes à mobs"
   dialog:
-    # [name] is the island name, or the owner's name if the island has none
+    # [name] est le nom de l'île, ou celui du propriétaire si l'île n'a pas de nom
     title: "<gold>Statistiques de l'île : [name]</gold>"
     summary-line: "<gray>[stat] : <white>[number]</white></gray>"
     stat-title: "<gold>[stat]</gold>"
-    # [number] is the page number and [total] is how many pages there are
+    # [number] est le numéro de la page et [total] le nombre de pages
     page: "<gray>Page [number] sur [total]</gray>"
-    # [mob] is replaced by the mob's name in the player's own language
+    # [mob] est remplacé par le nom du mob dans la langue du joueur
     entry: "<gray>[mob] : <white>[number]</white></gray>"
-    empty: "<gray>Rien n'a été enregistré pour le moment.</gray>"
+    empty: "<gray>Rien n'a encore été enregistré.</gray>"
     buttons:
       previous: "<yellow>Précédent</yellow>"
       next: "<yellow>Suivant</yellow>"
@@ -31,6 +31,6 @@ islandstats:
       description: "affiche les statistiques de ton île"
     admin:
       description: "affiche ou réinitialise les statistiques d'une île"
-      parameters: "<player> [reset]"
+      parameters: "<joueur> [reset]"
       reset-done: "<green>Les statistiques de l'île de [name] ont été réinitialisées.</green>"
-      confirm-reset: "<red>Cela supprimera de façon permanente toutes les statistiques de l'île de [name].</red>"
+      confirm-reset: "<red>Ça va effacer définitivement toutes les statistiques de l'île de [name].</red>"
