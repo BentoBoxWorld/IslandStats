@@ -31,6 +31,6 @@ islandstats:
       description: "affiche les statistiques de ton île"
     admin:
       description: "affiche ou réinitialise les statistiques d'une île"
-      parameters: "<joueur> [réinitialiser]"
+      parameters: "<player> [reset]"
       reset-done: "<green>Les statistiques de l'île de [name] ont été réinitialisées.</green>"
       confirm-reset: "<red>Cela supprimera de façon permanente toutes les statistiques de l'île de [name].</red>"
