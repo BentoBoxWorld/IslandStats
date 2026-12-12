@@ -1,0 +1,36 @@
+islandstats:
+  # Noms des statistiques, affichés sur les boutons, dans les titres et dans le chat.
+  stats:
+    kill-entity:
+      name: "Mobs tués par des joueurs"
+      description: "Les mobs qu'un joueur a tués sur l'île"
+    entity-death:
+      name: "Toutes les morts de mobs"
+      description: "Tous les mobs morts sur l'île, y compris dans les fermes à mobs"
+  dialog:
+    # [name] est le nom de l'île, ou celui du propriétaire si l'île n'a pas de nom
+    title: "<gold>Statistiques de l'île : [name]</gold>"
+    summary-line: "<gray>[stat] : <white>[number]</white></gray>"
+    stat-title: "<gold>[stat]</gold>"
+    # [number] est le numéro de la page et [total] le nombre de pages
+    page: "<gray>Page [number] sur [total]</gray>"
+    # [mob] est remplacé par le nom du mob dans la langue du joueur
+    entry: "<gray>[mob] : <white>[number]</white></gray>"
+    empty: "<gray>Rien n'a encore été enregistré.</gray>"
+    buttons:
+      previous: "<yellow>Précédent</yellow>"
+      next: "<yellow>Suivant</yellow>"
+      back: "Retour"
+      close: "Fermer"
+  chat:
+    header: "<gold>Statistiques de l'île : [name]</gold>"
+    stat-header: "<green>[stat] : <white>[number]</white></green>"
+    entry: "<gray>  [mob] : <white>[number]</white></gray>"
+  commands:
+    player:
+      description: "affiche les statistiques de ton île"
+    admin:
+      description: "affiche ou réinitialise les statistiques d'une île"
+      parameters: "<joueur> [reset]"
+      reset-done: "<green>Les statistiques de l'île de [name] ont été réinitialisées.</green>"
+      confirm-reset: "<red>Ça va effacer définitivement toutes les statistiques de l'île de [name].</red>"
